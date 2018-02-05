@@ -1,6 +1,6 @@
 Innehåll
 
 Mål med spelet
- - Utforska spelvärlden
+ - [Utforska spelvärlden]
  - Utkämpa strider
  - Utrusta karaktären
