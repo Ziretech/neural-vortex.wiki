@@ -1,1 +1,6 @@
-Welcome to the neural-vortex wiki!
+Innehåll
+
+Mål med spelet
+ - Utforska spelvärlden
+ - Utkämpa strider
+ - Utrusta karaktären
