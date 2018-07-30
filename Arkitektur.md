@@ -22,6 +22,6 @@ Komponent för att hantera alla användarfall i spelet. De två stora ingångarn
 
 ## Entity.NeuralVortex
 
-Detta lager borde innehålla de mest generella reglerna för spelet. Exakt hur detta lager kan se ut behöver vidare utforskas.
+Detta lager borde innehålla de mest generella reglerna för spelet. Exakt hur dessa regler kan se ut behöver undersökas.
 
 *"these entities are the business objects of the application. They encapsulate the most general and high-level rules. They are the least likely to change when something external changes."*
